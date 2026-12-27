@@ -1,0 +1,15 @@
+{
+  "name": "plotmetric-core",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Dependency-free FSI target and proposal comparison for early architectural feasibility studies.",
+  "scripts": {
+    "test": "node test.mjs && node --test test-scenarios.mjs",
+    "example": "node cli.mjs examples/comparison.json"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
