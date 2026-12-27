@@ -1,0 +1,10 @@
+{
+  "plot": 1200,
+  "deductions": 200,
+  "targetFSI": 2,
+  "scenarios": [
+    { "name": "Option A", "floorAreas": [650, 650, 500] },
+    { "name": "Option B", "floorAreas": [700, 700, 600] },
+    { "name": "Option C", "floorAreas": [750, 750, 650] }
+  ]
+}
